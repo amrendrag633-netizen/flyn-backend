@@ -1,0 +1,23 @@
+{
+  "products": [],
+  "orders": [],
+  "users": [],
+  "tickets": [],
+  "suggestions": [],
+  "riders": [
+    {
+      "id": "RDR-101",
+      "name": "Rohan S.",
+      "phone": "9876543210",
+      "passwordHash": "573c04e1c68b8a708c238b3c5222a794c5cc0c2ca9d2e213651bb36798ce081e",
+      "active": true
+    },
+    {
+      "id": "RDR-102",
+      "name": "Aman K.",
+      "phone": "9876501234",
+      "passwordHash": "7cda49dcd8abe87dfa884f6789699dfcad9e3cd23e31bc32dd37815ab6a136db",
+      "active": true
+    }
+  ]
+}
